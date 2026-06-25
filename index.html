@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign in to your account</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Font simulation for Microsoft's Segoe UI */
+    <style>
+        @font-face {
+            font-family: 'Segoe UI';
+            src: local('Segoe UI'), local('SegoeUI'), url('https://fonts.cdnfonts.com/s/19605/SegoeUI.woff') format('woff');
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="login-box">
+            <div class="logo-container">
+                <img src="https://logincdn.msauth.net/shared/1.0/content/images/logo.svg" alt="Microsoft Logo" class="logo">
+            </div>
+            
+            <h1 class="title">Sign in</h1>
+            <p class="subtitle">to continue to Microsoft 365</p>
+
+            <form id="loginForm" onsubmit="handleLogin(event)">
+                <div class="input-group">
+                    <input type="email" id="email" placeholder="Email, phone, or Skype" required autocomplete="off">
+                    <div class="error-message" id="emailError"></div>
+                </div>
+
+                <button type="submit" class="btn-primary">Next</button>
+
+                <div class="links">
+                    <a href="#">Can't access your account?</a>
+                </div>
+
+                <div class="separator">
+                    <div class="line"></div>
+                    <span>or</span>
+                    <div class="line"></div>
+                </div>
+
+                <button type="button" class="btn-secondary">
+                    <img src="https://logincdn.msauth.net/shared/1.0/content/images/google-icon.svg" alt="Google" style="width: 18px; height: 18px; margin-right: 8px;">
+                    Sign in with Google
+                </button>
+                
+                <button type="button" class="btn-link">
+                    Create one!
+                </button>
+            </form>
+        </div>
+        
+        <div class="footer-warning">
+            <p>This is a simulated login page for educational purposes.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
